@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Fri, 27 Nov 2026 14:23:42 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:44:34 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg"/>
@@ -14,6 +14,32 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url><title>La journée (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/la-journee.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Samedi 28 nov. 2026 : Olivier Niquet en brochette</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292483/samedi-28-nov-2026-olivier-niquet-en-brochette</link>
+<guid isPermaLink="false">ohdio-9887-1292483</guid>
+<pubDate>Sat, 28 Nov 2026 14:30:00 -0500</pubDate>
+<description>L’avocat ontarien Lawrence David explique pourquoi il conteste la loi québécoise sur le serment au roi. Éric Duhaime se dit prêt à prêter serment au roi en se cachant dans un garde-robe, en se croisant les doigts et en se bouchant le nez. Et la mairesse de Montréal, Soraya Martinez Ferrada, s’excuse d’avoir suggéré de manger du Kraft Dinner plutôt que du filet mignon si l’on manque d’argent.</description>
+<content:encoded><![CDATA[<p>L’avocat ontarien Lawrence David explique pourquoi il conteste la loi québécoise sur le serment au roi. Éric Duhaime se dit prêt à prêter serment au roi en se cachant dans un garde-robe, en se croisant les doigts et en se bouchant le nez. Et la mairesse de Montréal, Soraya Martinez Ferrada, s’excuse d’avoir suggéré de manger du Kraft Dinner plutôt que du filet mignon si l’on manque d’argent.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292483/samedi-28-nov-2026-olivier-niquet-en-brochette">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292483/samedi-28-nov-2026-olivier-niquet-en-brochette</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/cfec4b8f-3455-4ad7-9e7f-839bac2dcda0/2026-11-27_14_53_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="45642871" type="audio/mp4"/>
+<itunes:duration>00:39:15</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>870</itunes:episode>
+</item>
+<item>
+<title>Vendredi 27 nov. 2026 : Marc Cassivi et Catherine Morency</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292467/vendredi-27-nov-2026-marc-cassivi-et-catherine-morency</link>
+<guid isPermaLink="false">ohdio-9887-1292467</guid>
+<pubDate>Fri, 27 Nov 2026 14:30:00 -0500</pubDate>
+<description>Olivier résume la saga Kraft Dinner. Marc Cassivi critique Paper Tiger, l'un des meilleurs films de l'année. Et Catherine Morency propose des solutions pour financer les infrastructures à Montréal au lieu de hausser les taxes.</description>
+<content:encoded><![CDATA[<p>Olivier résume la saga Kraft Dinner. Marc Cassivi critique Paper Tiger, l'un des meilleurs films de l'année. Et Catherine Morency propose des solutions pour financer les infrastructures à Montréal au lieu de hausser les taxes.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292467/vendredi-27-nov-2026-marc-cassivi-et-catherine-morency">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292467/vendredi-27-nov-2026-marc-cassivi-et-catherine-morency</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/287059a4-a758-43e2-9543-7a97b555c56d/2026-11-27_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="41839356" type="audio/mp4"/>
+<itunes:duration>00:35:15</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>869</itunes:episode>
+</item>
 <item>
 <title>Jeudi 26 nov. 2026 : Nathalie Petrowski, Hugo Dumas et Alexandre Curzi</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292177/jeudi-26-nov-2026-nathalie-petrowski-hugo-dumas-et-alexandre-curzi</link>
@@ -377,32 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>841</itunes:episode>
-</item>
-<item>
-<title>Samedi 24 oct. 2026 : Olivier Niquet en brochette</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1283945/samedi-24-oct-2026-olivier-niquet-en-brochette</link>
-<guid isPermaLink="false">ohdio-9887-1283945</guid>
-<pubDate>Sat, 24 Oct 2026 14:30:00 -0500</pubDate>
-<description>La colère gronde à Louiseville, en raison du bruit des motards. Québec solidaire se poilievrise. Et Jean-François Lisée et Dimitri Soudas ont des opinions différentes sur les couilles de Paul St-Pierre Plamondon.</description>
-<content:encoded><![CDATA[<p>La colère gronde à Louiseville, en raison du bruit des motards. Québec solidaire se poilievrise. Et Jean-François Lisée et Dimitri Soudas ont des opinions différentes sur les couilles de Paul St-Pierre Plamondon.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1283945/samedi-24-oct-2026-olivier-niquet-en-brochette">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1283945/samedi-24-oct-2026-olivier-niquet-en-brochette</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/cf52e960-9651-4c46-a417-9fcb72995563/2026-10-23_15_00_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="43968997" type="audio/mp4"/>
-<itunes:duration>00:37:29</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>840</itunes:episode>
-</item>
-<item>
-<title>Vendredi 23 oct. 2026 : Pierre Brassard, Gabriel Nadeau-Dubois et Stéphanie Chouinard</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1283907/vendredi-23-oct-2026-pierre-brassard-gabriel-nadeau-dubois-et-stephanie-chouinard</link>
-<guid isPermaLink="false">ohdio-9887-1283907</guid>
-<pubDate>Fri, 23 Oct 2026 14:30:00 -0500</pubDate>
-<description>Stéphanie Chouinard explique les ambitions de Mark Carney en Turquie. Gabriel Nadeau-Dubois salue la priorité de Paul St-Pierre Plamondon, soit la lutte contre l’itinérance. Et Pierre Brassard s’inspire de Thélyson Orélien dans sa chronique.</description>
-<content:encoded><![CDATA[<p>Stéphanie Chouinard explique les ambitions de Mark Carney en Turquie. Gabriel Nadeau-Dubois salue la priorité de Paul St-Pierre Plamondon, soit la lutte contre l’itinérance. Et Pierre Brassard s’inspire de Thélyson Orélien dans sa chronique.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1283907/vendredi-23-oct-2026-pierre-brassard-gabriel-nadeau-dubois-et-stephanie-chouinard">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1283907/vendredi-23-oct-2026-pierre-brassard-gabriel-nadeau-dubois-et-stephanie-chouinard</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/6e797b0c-e722-4005-accf-d794c064f639/2026-10-23_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="37712430" type="audio/mp4"/>
-<itunes:duration>00:30:54</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>839</itunes:episode>
 </item>
 </channel>
 </rss>

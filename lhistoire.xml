@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>L’histoire (est encore jeune), des éphémérides sur l’acide! Jean-Philippe Wauthier insuffle l’énergie, l’esprit et le mordant de La journée (est encore jeune) au récit historique. Entouré de complices et de spécialistes, il présente le passé avec un sens du rythme, une curiosité et un humour assumé : c’est de l’histoire autrement!</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Fri, 27 Nov 2026 14:23:50 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:44:37 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url><title>L’histoire (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/lhistoire.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Le meilleur de la semaine du 23 novembre 2026</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292378/le-meilleur-de-la-semaine-du-23-novembre-2026</link>
+<guid isPermaLink="false">ohdio-1292378</guid>
+<pubDate>Sat, 28 Nov 2026 02:30:00 +0000</pubDate>
+<description>Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : la fondation de Charlie Hebdo, l’invention de la poubelle, la création du parc national de Banff et la sortie du film Casablanca.</description>
+<content:encoded><![CDATA[<p>Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : la fondation de Charlie Hebdo, l’invention de la poubelle, la création du parc national de Banff et la sortie du film Casablanca.</p><p>Épisode publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292378/le-meilleur-de-la-semaine-du-23-novembre-2026">https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292378/le-meilleur-de-la-semaine-du-23-novembre-2026</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/cb60dfb2-0f28-4d36-b250-e6d5ec8a27b0/2026-11-27_10_27_00_lhistoireestencorejeune_0000_128.mp4" length="86814329" type="audio/mp4"/>
+<itunes:duration>01:22:29</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>20</itunes:episode>
+</item>
 <item>
 <title>26 novembre 1942 : la sortie du film Casablanca</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1291291/26-novembre-1942-la-sortie-du-film-casablanca</link>
