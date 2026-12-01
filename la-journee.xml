@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Mon, 30 Nov 2026 02:18:51 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 14:57:59 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url><title>La journée (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/la-journee.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lundi 30 nov. 2026 : David Thibodeau et Hugues Sweeney</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292922/lundi-30-nov-2026-david-thibodeau-et-hugues-sweeney</link>
+<guid isPermaLink="false">ohdio-9887-1292922</guid>
+<pubDate>Mon, 30 Nov 2026 14:30:00 -0500</pubDate>
+<description>Olivier nous fait écouter la musique de l’avocat et ancien rappeur Lawrence David. David Thibodeau explique comment s’acheter une île. Et le PDG de Télé-Québec, Hugues Sweeney, justifie le changement de cap de la chaîne.</description>
+<content:encoded><![CDATA[<p>Olivier nous fait écouter la musique de l’avocat et ancien rappeur Lawrence David. David Thibodeau explique comment s’acheter une île. Et le PDG de Télé-Québec, Hugues Sweeney, justifie le changement de cap de la chaîne.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292922/lundi-30-nov-2026-david-thibodeau-et-hugues-sweeney">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292922/lundi-30-nov-2026-david-thibodeau-et-hugues-sweeney</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/f83f455d-bcc7-4c12-b8ce-48ddc56f222e/2026-11-30_14_16_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="47899453" type="audio/mp4"/>
+<itunes:duration>00:41:37</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>871</itunes:episode>
+</item>
 <item>
 <title>Samedi 28 nov. 2026 : Olivier Niquet en brochette</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1292483/samedi-28-nov-2026-olivier-niquet-en-brochette</link>
@@ -390,19 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>842</itunes:episode>
-</item>
-<item>
-<title>Lundi 26 oct. 2026 : Jean-Sébastien Girard, Suzie Bouchard et Gabrielle Côté</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1284403/lundi-26-oct-2026-jean-sebastien-girard-suzie-bouchard-et-gabrielle-cote</link>
-<guid isPermaLink="false">ohdio-9887-1284403</guid>
-<pubDate>Mon, 26 Oct 2026 14:30:00 -0500</pubDate>
-<description>Olivier nous fait écouter Luc Ferrandez, qui prédit que Paul St-Pierre Plamondon va divorcer. Suzie Bouchard explique ce qui changerait si le droit au logement était inscrit dans la Charte des droits et libertés de la personne. Et Gabrielle Côté, en Europe, donne de ses nouvelles.</description>
-<content:encoded><![CDATA[<p>Olivier nous fait écouter Luc Ferrandez, qui prédit que Paul St-Pierre Plamondon va divorcer. Suzie Bouchard explique ce qui changerait si le droit au logement était inscrit dans la Charte des droits et libertés de la personne. Et Gabrielle Côté, en Europe, donne de ses nouvelles.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1284403/lundi-26-oct-2026-jean-sebastien-girard-suzie-bouchard-et-gabrielle-cote">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1284403/lundi-26-oct-2026-jean-sebastien-girard-suzie-bouchard-et-gabrielle-cote</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/7d259124-424f-46ab-aaa1-739587b49aae/2026-10-26_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="36363568" type="audio/mp4"/>
-<itunes:duration>00:29:30</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>841</itunes:episode>
 </item>
 </channel>
 </rss>
