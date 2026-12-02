@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>L’histoire (est encore jeune), des éphémérides sur l’acide! Jean-Philippe Wauthier insuffle l’énergie, l’esprit et le mordant de La journée (est encore jeune) au récit historique. Entouré de complices et de spécialistes, il présente le passé avec un sens du rythme, une curiosité et un humour assumé : c’est de l’histoire autrement!</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Tue, 01 Dec 2026 15:30:56 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 16:30:23 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url><title>L’histoire (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/lhistoire.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>1er décembre 1955 : Rosa Parks refuse de céder sa place dans un autobus</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292845/1er-decembre-1955-rosa-parks-refuse-de-ceder-sa-place-dans-un-autobus</link>
+<guid isPermaLink="false">ohdio-1292845</guid>
+<pubDate>Tue, 01 Dec 2026 23:30:00 +0000</pubDate>
+<description>Est-il offensant qu’une femme serve son mari à table en premier, avant les autres convives? Vous trouverez la réponse dans La Presse du 1er décembre 1955, dans le Courrier de Colette! L’organisatrice communautaire Stéphanie Germain et l’humoriste Erich Preach se penchent sur la vie d’une figure emblématique du mouvement contre la ségrégation dans le sud des États-Unis : Rosa Parks.</description>
+<content:encoded><![CDATA[<p>Est-il offensant qu’une femme serve son mari à table en premier, avant les autres convives? Vous trouverez la réponse dans La Presse du 1er décembre 1955, dans le Courrier de Colette! L’organisatrice communautaire Stéphanie Germain et l’humoriste Erich Preach se penchent sur la vie d’une figure emblématique du mouvement contre la ségrégation dans le sud des États-Unis : Rosa Parks.</p><p>Épisode publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292845/1er-decembre-1955-rosa-parks-refuse-de-ceder-sa-place-dans-un-autobus">https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292845/1er-decembre-1955-rosa-parks-refuse-de-ceder-sa-place-dans-un-autobus</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/c645acdd-e234-4c4c-aef1-83514a22f9dc/2026-11-30_10_56_00_lhistoireestencorejeune_0000_128.mp4" length="36925305" type="audio/mp4"/>
+<itunes:duration>00:30:05</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>22</itunes:episode>
+</item>
 <item>
 <title>30 novembre 1999 : l’acquisition des Expos de Montréal par Jeffrey Loria</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292840/30-novembre-1999-lacquisition-des-expos-de-montreal-par-jeffrey-loria</link>
