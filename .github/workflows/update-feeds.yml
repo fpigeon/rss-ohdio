@@ -1,15 +1,18 @@
 # Met à jour les trois flux RSS OHdio chaque jour et les publie sur la branche main.
-# Version 4 (1er déc. 2026) : reprend la v3 (chaque flux dans sa propre étape,
-# un flux en échec n'empêche plus les autres d'être publiés) et ajoute un
-# deuxième déclenchement quotidien à 21 h HE. Raison : les exécutions
-# planifiées de 16 h se déclenchent souvent avec 5 à 12 h de retard et
-# échouent par intermittence ; le passage de 21 h sert de rattrapage le
-# même soir et inclut l'épisode de L'histoire publié vers 18 h 30, qui
-# n'arrivait sinon que le lendemain. Les scripts v4 réutilisent le flux
-# déjà publié comme cache (presque aucun appel réseau pour les épisodes
-# connus) et refusent d'écraser un bon flux par un résultat dégradé.
-# Si rien n'a changé, aucun commit n'est créé : les deux passages sont
-# sans danger.
+# Version 5 (2 déc. 2026) : reprend la v4 telle quelle (chaque flux dans sa
+# propre étape, publication même si une étape échoue, cache du flux déjà
+# publié, refus d'écraser un bon flux par un résultat dégradé) et ne change
+# que les heures de déclenchement. Raison : le 1er déc., les deux créneaux
+# planifiés de la v4 (16 h et 21 h HE) ne se sont jamais déclenchés — aucune
+# exécution après le test manuel nº 11, alors que la v4 est prouvée en
+# manuel. Les deux crons de la v4 tombaient à la minute 0, et GitHub
+# documente que le début de chaque heure est une période de forte charge
+# pour l'événement schedule : les exécutions y sont retardées, voire
+# abandonnées sans laisser de trace. La v5 déplace donc les passages hors
+# de la minute 0 (16 h 07 et 21 h 11 HE) et ajoute un troisième passage
+# matinal (6 h 47 HE) qui rattrape, avant le verdict de 8 h, une soirée où
+# les deux premiers passages auraient été abandonnés. Si rien n'a changé,
+# aucun commit n'est créé : les trois passages sont sans danger.
 #
 # INSTALLATION (manuelle, l'appli Muse ne peut pas écrire dans .github/workflows) :
 # sur GitHub, dans fpigeon/rss-ohdio, ouvrir .github/workflows/update-feeds.yml,
@@ -20,11 +23,16 @@ name: Mettre à jour les flux OHdio
 
 on:
   schedule:
-    # 21 h UTC = 16 h heure de l'Est en hiver (17 h en heure d'été)
-    - cron: "0 21 * * *"
-    # 2 h UTC = 21 h heure de l'Est en hiver (22 h en heure d'été) :
-    # rattrapage du soir + épisode de L'histoire du jour même
-    - cron: "0 2 * * *"
+    # 21 h 07 UTC = 16 h 07 heure de l'Est en hiver (17 h 07 en heure d'été)
+    # Minute 7 plutôt que 0 : le début de l'heure est le créneau le plus
+    # congestionné de GitHub Actions (retards, voire abandons).
+    - cron: "7 21 * * *"
+    # 2 h 11 UTC = 21 h 11 heure de l'Est en hiver (22 h 11 en heure d'été) :
+    # rattrapage du soir + épisode de L'histoire du jour même (vers 18 h 30)
+    - cron: "11 2 * * *"
+    # 11 h 47 UTC = 6 h 47 heure de l'Est en hiver (7 h 47 en heure d'été) :
+    # rattrapage matinal si les deux passages de la veille ont été abandonnés
+    - cron: "47 11 * * *"
   workflow_dispatch:
 
 permissions:
