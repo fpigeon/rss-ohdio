@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Wed, 02 Dec 2026 16:30:21 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 14:48:34 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url><title>La journée (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/la-journee.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Mercredi 2 déc. 2026 : Magali Picard et Justine Philie</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293573/mercredi-2-dec-2026-magali-picard-et-justine-philie</link>
+<guid isPermaLink="false">ohdio-9887-1293573</guid>
+<pubDate>Wed, 02 Dec 2026 14:30:00 -0500</pubDate>
+<description>Justine Philie parle du passé de rappeur de l’avocat Lawrence David. Et Magali Picard défend le salaire des cols bleus et commente la photo de six d'entre eux en train de planter un arbre.</description>
+<content:encoded><![CDATA[<p>Justine Philie parle du passé de rappeur de l’avocat Lawrence David. Et Magali Picard défend le salaire des cols bleus et commente la photo de six d'entre eux en train de planter un arbre.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293573/mercredi-2-dec-2026-magali-picard-et-justine-philie">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293573/mercredi-2-dec-2026-magali-picard-et-justine-philie</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/d14a64f3-84c0-4bc8-80f6-bc1c0ce13f6e/2026-12-02_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="39972069" type="audio/mp4"/>
+<itunes:duration>00:33:17</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>873</itunes:episode>
+</item>
 <item>
 <title>Mardi 1er déc. 2026 : Suzie Bouchard et Pierre Céré</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293219/mardi-1er-dec-2026-suzie-bouchard-et-pierre-cere</link>
@@ -390,19 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>844</itunes:episode>
-</item>
-<item>
-<title>Mercredi 28 oct. 2026 Jean-Sébastien Girard, Simon-Olivier Lorange et Alain Branchaud</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1284905/mercredi-28-oct-2026-jean-sebastien-girard-simon-olivier-lorange-et-alain-branchaud</link>
-<guid isPermaLink="false">ohdio-9887-1284905</guid>
-<pubDate>Wed, 28 Oct 2026 14:30:00 -0500</pubDate>
-<description>Olivier résume la chicane entre Mark Carney et PSPP. Simon-Olivier Lorange raconte comment s’est déroulée la Classique Héritage. Et le biologiste Alain Branchaud parle de la COP17 sur la biodiversité.</description>
-<content:encoded><![CDATA[<p>Olivier résume la chicane entre Mark Carney et PSPP. Simon-Olivier Lorange raconte comment s’est déroulée la Classique Héritage. Et le biologiste Alain Branchaud parle de la COP17 sur la biodiversité.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1284905/mercredi-28-oct-2026-jean-sebastien-girard-simon-olivier-lorange-et-alain-branchaud">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1284905/mercredi-28-oct-2026-jean-sebastien-girard-simon-olivier-lorange-et-alain-branchaud</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/31198491-712d-44af-8598-c95b94fa30e6/2026-10-28_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="36359690" type="audio/mp4"/>
-<itunes:duration>00:29:30</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>843</itunes:episode>
 </item>
 </channel>
 </rss>
