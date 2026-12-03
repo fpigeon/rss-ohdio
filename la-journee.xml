@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Thu, 03 Dec 2026 18:11:06 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 20:58:35 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url><title>La journée (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/la-journee.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Jeudi 3 déc. 2026 : Nathalie Petrowski, Hugo Dumas et Marie-Michèle Sioui</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293956/jeudi-3-dec-2026-nathalie-petrowski-hugo-dumas-et-marie-michele-sioui</link>
+<guid isPermaLink="false">ohdio-9887-1293956</guid>
+<pubDate>Thu, 03 Dec 2026 14:30:00 -0500</pubDate>
+<description>Marie-Michèle Sioui explique comment c'est de courir après des ministres à l’Assemblée nationale. Nathalie Petrowski parle de 2026 revue et corrigée, un spectacle qu'elle trouve trop moralisateur. Et Hugo Dumas critique la série documentaire sur Melania Trump, qui est d’un ennui mortel.</description>
+<content:encoded><![CDATA[<p>Marie-Michèle Sioui explique comment c'est de courir après des ministres à l’Assemblée nationale. Nathalie Petrowski parle de 2026 revue et corrigée, un spectacle qu'elle trouve trop moralisateur. Et Hugo Dumas critique la série documentaire sur Melania Trump, qui est d’un ennui mortel.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293956/jeudi-3-dec-2026-nathalie-petrowski-hugo-dumas-et-marie-michele-sioui">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293956/jeudi-3-dec-2026-nathalie-petrowski-hugo-dumas-et-marie-michele-sioui</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/cf7703f6-2d49-45bd-b28d-bfe66a3ffabe/2026-12-03_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="40247547" type="audio/mp4"/>
+<itunes:duration>00:33:35</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>874</itunes:episode>
+</item>
 <item>
 <title>Mercredi 2 déc. 2026 : Magali Picard et Justine Philie</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1293573/mercredi-2-dec-2026-magali-picard-et-justine-philie</link>
@@ -390,19 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>845</itunes:episode>
-</item>
-<item>
-<title>Jeudi 29 oct. 2026 : Nathalie Petrowski, Hugo Dumas et Francis Verreault-Paul</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1285158/jeudi-29-oct-2026-nathalie-petrowski-hugo-dumas-et-francis-verreault-paul</link>
-<guid isPermaLink="false">ohdio-9887-1285158</guid>
-<pubDate>Thu, 29 Oct 2026 14:30:00 -0500</pubDate>
-<description>Nathalie Petrowski s'indigne que le Québec oublie ses tragédies. Hugo Dumas s’intéresse à la série documentaire Salvatoré : une recette de famille. Et Francis Verreault-Paul explique les pour et les contre de la Loi sur les Indiens.</description>
-<content:encoded><![CDATA[<p>Nathalie Petrowski s'indigne que le Québec oublie ses tragédies. Hugo Dumas s’intéresse à la série documentaire Salvatoré : une recette de famille. Et Francis Verreault-Paul explique les pour et les contre de la Loi sur les Indiens.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1285158/jeudi-29-oct-2026-nathalie-petrowski-hugo-dumas-et-francis-verreault-paul">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1285158/jeudi-29-oct-2026-nathalie-petrowski-hugo-dumas-et-francis-verreault-paul</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/f309dc68-ecec-4456-9f4b-f788d86b0ff1/2026-10-29_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="40705245" type="audio/mp4"/>
-<itunes:duration>00:34:03</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>844</itunes:episode>
 </item>
 </channel>
 </rss>
