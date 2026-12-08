@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>L’histoire (est encore jeune), des éphémérides sur l’acide! Jean-Philippe Wauthier insuffle l’énergie, l’esprit et le mordant de La journée (est encore jeune) au récit historique. Entouré de complices et de spécialistes, il présente le passé avec un sens du rythme, une curiosité et un humour assumé : c’est de l’histoire autrement!</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Mon, 07 Dec 2026 11:28:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:48:21 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url><title>L’histoire (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/lhistoire.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>7 décembre 1941 : l’attaque de Pearl Harbor</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294687/7-decembre-1941-lattaque-de-pearl-harbor</link>
+<guid isPermaLink="false">ohdio-1294687</guid>
+<pubDate>Mon, 07 Dec 2026 23:30:00 +0000</pubDate>
+<description>L’attaque de la base militaire navale américaine de Pearl Harbor est la deuxième attaque la plus meurtrière sur le sol américain après les attentats du 11 septembre. L’historien Sébastien Vincent explique pourquoi le Japon s’en est pris aux États-Unis, et Jean-Sébastien Girard nous lit le journal de sa grand-mère Yvette, qui, le 7 décembre 1983, est allée acheter un cadeau au Canadienne Taiyeur.</description>
+<content:encoded><![CDATA[<p>L’attaque de la base militaire navale américaine de Pearl Harbor est la deuxième attaque la plus meurtrière sur le sol américain après les attentats du 11 septembre. L’historien Sébastien Vincent explique pourquoi le Japon s’en est pris aux États-Unis, et Jean-Sébastien Girard nous lit le journal de sa grand-mère Yvette, qui, le 7 décembre 1983, est allée acheter un cadeau au Canadienne Taiyeur.</p><p>Épisode publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294687/7-decembre-1941-lattaque-de-pearl-harbor">https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294687/7-decembre-1941-lattaque-de-pearl-harbor</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/eff35989-b276-412e-b7c4-6acdc61281d1/2026-12-07_15_30_00_lhistoireestencorejeune_0000_128.mp4" length="41042589" type="audio/mp4"/>
+<itunes:duration>00:34:25</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>26</itunes:episode>
+</item>
 <item>
 <title>Le meilleur de la semaine du 30 novembre 2026</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1294151/le-meilleur-de-la-semaine-du-30-novembre-2026</link>
