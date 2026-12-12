@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Sat, 12 Dec 2026 10:59:49 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:50:39 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url><title>La journée (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/la-journee.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Samedi 12 déc. 2026 : Olivier Niquet en brochette</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295828/samedi-12-dec-2026-olivier-niquet-en-brochette</link>
+<guid isPermaLink="false">ohdio-9887-1295828</guid>
+<pubDate>Sat, 12 Dec 2026 14:30:00 -0500</pubDate>
+<description>Le maire de Shawinigan, Yves Lévesque, s’adresse à Gene Simmons, de Kiss, en se vantant d’être plus badass que lui. Mark Carney félicite la nouvelle députée libérale Chantal Soucy, qu’il rebaptise Sushi. Et un scandale éclate au Centre Bell lorsque deux personnes se chicanent pour un bâton de hockey que Nick Suzuki a donné à la fin du match du Canadien.</description>
+<content:encoded><![CDATA[<p>Le maire de Shawinigan, Yves Lévesque, s’adresse à Gene Simmons, de Kiss, en se vantant d’être plus badass que lui. Mark Carney félicite la nouvelle députée libérale Chantal Soucy, qu’il rebaptise Sushi. Et un scandale éclate au Centre Bell lorsque deux personnes se chicanent pour un bâton de hockey que Nick Suzuki a donné à la fin du match du Canadien.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295828/samedi-12-dec-2026-olivier-niquet-en-brochette">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295828/samedi-12-dec-2026-olivier-niquet-en-brochette</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/31d6f891-c022-450b-bc59-85d4cfd5a08b/2026-12-11_15_18_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="46189791" type="audio/mp4"/>
+<itunes:duration>00:39:49</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>882</itunes:episode>
+</item>
 <item>
 <title>Vendredi 11 déc. 2026 : Anne-France Goldwater et Pierre Brassard</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295797/vendredi-11-dec-2026-anne-france-goldwater-et-pierre-brassard</link>
@@ -390,19 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>853</itunes:episode>
-</item>
-<item>
-<title>Samedi 7 nov. 2026 : Olivier Niquet en brochette</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1287678/samedi-7-nov-2026-olivier-niquet-en-brochette</link>
-<guid isPermaLink="false">ohdio-9887-1287678</guid>
-<pubDate>Sat, 07 Nov 2026 14:30:00 -0500</pubDate>
-<description>La nomination de Jacinthe-Eve Arel au Parti québécois choque beaucoup de gens. L’ex-maire de Saguenay Jean Tremblay se dit très inspiré par les prières générées par l’intelligence artificielle. Et Martin St-Louis explique que la défaite historique du Canadien contre les Jets est due aux détails qui ont descendu.</description>
-<content:encoded><![CDATA[<p>La nomination de Jacinthe-Eve Arel au Parti québécois choque beaucoup de gens. L’ex-maire de Saguenay Jean Tremblay se dit très inspiré par les prières générées par l’intelligence artificielle. Et Martin St-Louis explique que la défaite historique du Canadien contre les Jets est due aux détails qui ont descendu.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1287678/samedi-7-nov-2026-olivier-niquet-en-brochette">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1287678/samedi-7-nov-2026-olivier-niquet-en-brochette</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/b8158ddc-5d31-4836-a0c5-0ed091b978dd/2026-11-06_15_00_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="47825723" type="audio/mp4"/>
-<itunes:duration>00:41:32</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>852</itunes:episode>
 </item>
 </channel>
 </rss>
