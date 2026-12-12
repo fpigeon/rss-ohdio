@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Fri, 11 Dec 2026 18:04:28 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 04:32:36 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url><title>La journée (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/la-journee.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Vendredi 11 déc. 2026 : Anne-France Goldwater et Pierre Brassard</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295797/vendredi-11-dec-2026-anne-france-goldwater-et-pierre-brassard</link>
+<guid isPermaLink="false">ohdio-9887-1295797</guid>
+<pubDate>Fri, 11 Dec 2026 14:30:00 -0500</pubDate>
+<description>Olivier nous fait écouter les parlementaires à l’Assemblée nationale qui semblent être en rodage. Anne-France Goldwater explique que la réforme du droit de la famille est une catastrophe. Et Pierre Brassard a quelques suggestions pour rendre James Bond plus québécois.</description>
+<content:encoded><![CDATA[<p>Olivier nous fait écouter les parlementaires à l’Assemblée nationale qui semblent être en rodage. Anne-France Goldwater explique que la réforme du droit de la famille est une catastrophe. Et Pierre Brassard a quelques suggestions pour rendre James Bond plus québécois.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295797/vendredi-11-dec-2026-anne-france-goldwater-et-pierre-brassard">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295797/vendredi-11-dec-2026-anne-france-goldwater-et-pierre-brassard</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/978bbdea-0b35-4207-8bb9-e9045c529acc/2026-12-11_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="36359921" type="audio/mp4"/>
+<itunes:duration>00:29:30</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>881</itunes:episode>
+</item>
 <item>
 <title>Jeudi 10 déc. 2026 : Nathalie Petrowski, Hugo Dumas et Isabelle Richer</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1295489/jeudi-10-dec-2026-nathalie-petrowski-hugo-dumas-et-isabelle-richer</link>
@@ -390,19 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>852</itunes:episode>
-</item>
-<item>
-<title>Vendredi 6 nov. 2026 : Robin-Joël Cool et Pasquale Harrison-Julien</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1287622/vendredi-6-nov-2026-robin-joel-cool-et-pasquale-harrison-julien</link>
-<guid isPermaLink="false">ohdio-9887-1287622</guid>
-<pubDate>Fri, 06 Nov 2026 14:30:00 -0500</pubDate>
-<description>Olivier nous fait écouter Pierre Poilievre, qui se moque de ce que le PLC appelle des investissements. Robin-Joël Cool propose que chaque personne choisisse son fuseau horaire pour résoudre le problème du changement d'heure. Et Pasquale Harrison-Julien s’intéresse aux peptides injectables non homologués.</description>
-<content:encoded><![CDATA[<p>Olivier nous fait écouter Pierre Poilievre, qui se moque de ce que le PLC appelle des investissements. Robin-Joël Cool propose que chaque personne choisisse son fuseau horaire pour résoudre le problème du changement d'heure. Et Pasquale Harrison-Julien s’intéresse aux peptides injectables non homologués.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1287622/vendredi-6-nov-2026-robin-joel-cool-et-pasquale-harrison-julien">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1287622/vendredi-6-nov-2026-robin-joel-cool-et-pasquale-harrison-julien</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/1a3c882e-0f99-49dd-a8c7-d6c47d45622f/2026-11-06_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="36356873" type="audio/mp4"/>
-<itunes:duration>00:29:29</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>851</itunes:episode>
 </item>
 </channel>
 </rss>
