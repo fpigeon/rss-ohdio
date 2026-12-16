@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Wed, 16 Dec 2026 13:25:48 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 20:26:05 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url><title>La journée (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/la-journee.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Mercredi 16 déc. 2026 : Jean-Sébastien Girard, Paul Journet, Josée Boileau et Raymond Chrétien</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296947/mercredi-16-dec-2026-jean-sebastien-girard-paul-journet-josee-boileau-et-raymond-chretien</link>
+<guid isPermaLink="false">ohdio-9887-1296947</guid>
+<pubDate>Wed, 16 Dec 2026 14:30:00 -0500</pubDate>
+<description>Paul Journet et Josée Boileau commentent les révélations sur la ministre Anne Nguyen et le président de l’Assemblée nationale, Jean-François Arsenault. Et l’ex-diplomate Raymond Chrétien parle du G20.</description>
+<content:encoded><![CDATA[<p>Paul Journet et Josée Boileau commentent les révélations sur la ministre Anne Nguyen et le président de l’Assemblée nationale, Jean-François Arsenault. Et l’ex-diplomate Raymond Chrétien parle du G20.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296947/mercredi-16-dec-2026-jean-sebastien-girard-paul-journet-josee-boileau-et-raymond-chretien">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296947/mercredi-16-dec-2026-jean-sebastien-girard-paul-journet-josee-boileau-et-raymond-chretien</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/709237ac-2a6d-4649-bb7c-0b898d6a5135/2026-12-16_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="39915281" type="audio/mp4"/>
+<itunes:duration>00:33:13</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>885</itunes:episode>
+</item>
 <item>
 <title>Mardi 15 déc. 2026 : Thomas Juneau et Félix Lemieux</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296567/mardi-15-dec-2026-thomas-juneau-et-felix-lemieux</link>
@@ -390,19 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>856</itunes:episode>
-</item>
-<item>
-<title>Mercredi 11 nov. 2026 : Simon-Olivier Lorange et Fabrice de Pierrebourg</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1288737/mercredi-11-nov-2026-simon-olivier-lorange-et-fabrice-de-pierrebourg</link>
-<guid isPermaLink="false">ohdio-9887-1288737</guid>
-<pubDate>Wed, 11 Nov 2026 14:30:00 -0500</pubDate>
-<description>Olivier nous fait écouter des péquistes qui évitent de se prononcer sur la nomination de Jacinthe-Eve Arel. Simon-Olivier Lorange s'inquiète qu’on ne parle pas assez du Canadien. Et Fabrice de Pierrebourg raconte ses voyages dans une Ukraine en guerre.</description>
-<content:encoded><![CDATA[<p>Olivier nous fait écouter des péquistes qui évitent de se prononcer sur la nomination de Jacinthe-Eve Arel. Simon-Olivier Lorange s'inquiète qu’on ne parle pas assez du Canadien. Et Fabrice de Pierrebourg raconte ses voyages dans une Ukraine en guerre.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1288737/mercredi-11-nov-2026-simon-olivier-lorange-et-fabrice-de-pierrebourg">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1288737/mercredi-11-nov-2026-simon-olivier-lorange-et-fabrice-de-pierrebourg</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/ae3b2948-7480-4c46-8686-9641f1f43f4f/2026-11-11_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="36359690" type="audio/mp4"/>
-<itunes:duration>00:29:30</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>855</itunes:episode>
 </item>
 </channel>
 </rss>
