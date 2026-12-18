@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>L’histoire (est encore jeune), des éphémérides sur l’acide! Jean-Philippe Wauthier insuffle l’énergie, l’esprit et le mordant de La journée (est encore jeune) au récit historique. Entouré de complices et de spécialistes, il présente le passé avec un sens du rythme, une curiosité et un humour assumé : c’est de l’histoire autrement!</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Thu, 17 Dec 2026 17:20:51 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:26:16 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url><title>L’histoire (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/lhistoire.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>17 décembre 1989 : le premier épisode des Simpson</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296066/17-decembre-1989-le-premier-episode-des-simpson</link>
+<guid isPermaLink="false">ohdio-1296066</guid>
+<pubDate>Thu, 17 Dec 2026 23:30:00 +0000</pubDate>
+<description>Homer, Marge, Bart, Lisa et Maggie Simpson débarquent à la télévision américaine le 17 décembre 1989 et à TQS en septembre 1991. C’est un succès instantané pour cette série qui, en 2026, diffuse sa 38e saison. Grande fan de cette émission culte, Hélène Laurin raconte comment cette famille dysfonctionnelle de Springfield a vu le jour et parle de l’importance de l’adaptation et du doublage québécois.</description>
+<content:encoded><![CDATA[<p>Homer, Marge, Bart, Lisa et Maggie Simpson débarquent à la télévision américaine le 17 décembre 1989 et à TQS en septembre 1991. C’est un succès instantané pour cette série qui, en 2026, diffuse sa 38e saison. Grande fan de cette émission culte, Hélène Laurin raconte comment cette famille dysfonctionnelle de Springfield a vu le jour et parle de l’importance de l’adaptation et du doublage québécois.</p><p>Épisode publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296066/17-decembre-1989-le-premier-episode-des-simpson">https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296066/17-decembre-1989-le-premier-episode-des-simpson</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/728d8e3d-a079-45b5-80b2-f4dbf4925081/2026-12-14_09_30_00_lhistoireestencorejeune_0000_128.mp4" length="40166223" type="audio/mp4"/>
+<itunes:duration>00:33:30</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>34</itunes:episode>
+</item>
 <item>
 <title>16 décembre 1773 : le Boston Tea Party</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296063/16-decembre-1773-le-boston-tea-party</link>
@@ -390,19 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>5</itunes:episode>
-</item>
-<item>
-<title>5 novembre 1981 : la nuit des longs couteaux du Québec</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1286193/5-novembre-1981-la-nuit-des-longs-couteaux-du-quebec</link>
-<guid isPermaLink="false">ohdio-1286193</guid>
-<pubDate>Thu, 05 Nov 2026 23:30:00 +0000</pubDate>
-<description>Le 5 novembre 1981, les Nordiques sont en tête de la Division Adams et le nombre de médecins au Québec est… trop élevé! Jean-Philippe reçoit le professeur d’histoire Marc-André Larocque pour parler de la nuit où Pierre Elliott Trudeau et neuf premiers ministres provinciaux concluent une entente pour rapatrier la Constitution, à l’insu du Québec. Quarante-cinq ans plus tard, David Thibodeau, citoyen de Vancouver et Québécois d’origine, s’excuse au nom de la Colombie-Britannique.</description>
-<content:encoded><![CDATA[<p>Le 5 novembre 1981, les Nordiques sont en tête de la Division Adams et le nombre de médecins au Québec est… trop élevé! Jean-Philippe reçoit le professeur d’histoire Marc-André Larocque pour parler de la nuit où Pierre Elliott Trudeau et neuf premiers ministres provinciaux concluent une entente pour rapatrier la Constitution, à l’insu du Québec. Quarante-cinq ans plus tard, David Thibodeau, citoyen de Vancouver et Québécois d’origine, s’excuse au nom de la Colombie-Britannique.</p><p>Épisode publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1286193/5-novembre-1981-la-nuit-des-longs-couteaux-du-quebec">https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1286193/5-novembre-1981-la-nuit-des-longs-couteaux-du-quebec</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/93ff8f37-deaf-4394-a420-0518c77819fd/2026-11-02_10_46_00_lhistoireestencorejeune_0000_128.mp4" length="36808049" type="audio/mp4"/>
-<itunes:duration>00:29:58</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>4</itunes:episode>
 </item>
 </channel>
 </rss>
