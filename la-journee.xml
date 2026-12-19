@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l'actualité dans le tordeur, avec l'esprit mordant et affûté qu'on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l'émission culte La soirée est (encore) jeune en retrouveront l'énergie, le plaisir et le côté juste assez piquant.</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Sat, 19 Dec 2026 07:49:42 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:03:40 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/w_1400,h_1400/v1/audio/partenaire-externe/1x1/la-journee-est-encore-jeune-visuel-partenaire-externe.jpg</url><title>La journée (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/la-journee.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Samedi 19 déc. 2026 : Olivier Niquet en brochette</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1297491/samedi-19-dec-2026-olivier-niquet-en-brochette</link>
+<guid isPermaLink="false">ohdio-9887-1297491</guid>
+<pubDate>Sat, 19 Dec 2026 14:30:00 -0500</pubDate>
+<description>Paul St-Pierre Plamondon, Charles Milliard et Éric Duhaime s’offrent des cadeaux. Un hommage à Paul Martin s’est presque transformé en scandale. Et le retirement d’une étoile d’un sapin de la SAAQ à Laval cause toute une indignation.</description>
+<content:encoded><![CDATA[<p>Paul St-Pierre Plamondon, Charles Milliard et Éric Duhaime s’offrent des cadeaux. Un hommage à Paul Martin s’est presque transformé en scandale. Et le retirement d’une étoile d’un sapin de la SAAQ à Laval cause toute une indignation.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1297491/samedi-19-dec-2026-olivier-niquet-en-brochette">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1297491/samedi-19-dec-2026-olivier-niquet-en-brochette</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/df9fc4f8-e096-48da-84cb-d3d256319b65/2026-12-18_12_11_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="43086545" type="audio/mp4"/>
+<itunes:duration>00:36:33</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>888</itunes:episode>
+</item>
 <item>
 <title>Vendredi 18 déc. 2026 : Jean-Sébastien Girard, Régis Lebeaume et Joanne Liu</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1297477/vendredi-18-dec-2026-jean-sebastien-girard-regis-lebeaume-et-joanne-liu</link>
@@ -390,19 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>859</itunes:episode>
-</item>
-<item>
-<title>Samedi 14 nov. 2026 : Olivier Niquet en brochette</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1289498/samedi-14-nov-2026-olivier-niquet-en-brochette</link>
-<guid isPermaLink="false">ohdio-9887-1289498</guid>
-<pubDate>Sat, 14 Nov 2026 14:30:00 -0500</pubDate>
-<description>Des péquistes évitent de se prononcer sur la nomination de Jacinthe-Eve Arel. Des mononcles commentent le Gala de l'Adisq. Et une citoyenne de Sainte-Monique croit avoir aperçu un cougar.</description>
-<content:encoded><![CDATA[<p>Des péquistes évitent de se prononcer sur la nomination de Jacinthe-Eve Arel. Des mononcles commentent le Gala de l'Adisq. Et une citoyenne de Sainte-Monique croit avoir aperçu un cougar.</p><p>Épisode diffusé sur ICI Première et publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1289498/samedi-14-nov-2026-olivier-niquet-en-brochette">https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1289498/samedi-14-nov-2026-olivier-niquet-en-brochette</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/f561f144-b5c4-4ad7-afe5-51e5bbe8ad0e/2026-11-13_16_02_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="42370964" type="audio/mp4"/>
-<itunes:duration>00:35:48</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>858</itunes:episode>
 </item>
 </channel>
 </rss>
