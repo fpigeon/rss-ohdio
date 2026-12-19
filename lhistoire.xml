@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>L’histoire (est encore jeune), des éphémérides sur l’acide! Jean-Philippe Wauthier insuffle l’énergie, l’esprit et le mordant de La journée (est encore jeune) au récit historique. Entouré de complices et de spécialistes, il présente le passé avec un sens du rythme, une curiosité et un humour assumé : c’est de l’histoire autrement!</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Sat, 19 Dec 2026 00:21:49 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 07:49:44 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url><title>L’histoire (est encore jeune)</title><link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/lhistoire.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Le meilleur de la semaine du 14 décembre 2026</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1297416/le-meilleur-de-la-semaine-du-14-decembre-2026</link>
+<guid isPermaLink="false">ohdio-1297416</guid>
+<pubDate>Sat, 19 Dec 2026 02:30:00 +0000</pubDate>
+<description>Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : l’adoption du calendrier grégorien, la fermeture de la centrale nucléaire de Tchernobyl, le Boston Tea Party et la diffusion du premier épisode des Simpson.</description>
+<content:encoded><![CDATA[<p>Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : l’adoption du calendrier grégorien, la fermeture de la centrale nucléaire de Tchernobyl, le Boston Tea Party et la diffusion du premier épisode des Simpson.</p><p>Épisode publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1297416/le-meilleur-de-la-semaine-du-14-decembre-2026">https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1297416/le-meilleur-de-la-semaine-du-14-decembre-2026</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/28913aa8-3fa6-4f25-83fa-1e7e93163335/2026-12-18_09_46_00_lhistoireestencorejeune_0000_128.mp4" length="86811034" type="audio/mp4"/>
+<itunes:duration>01:22:28</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>35</itunes:episode>
+</item>
 <item>
 <title>17 décembre 1989 : le premier épisode des Simpson</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296066/17-decembre-1989-le-premier-episode-des-simpson</link>
@@ -390,19 +403,6 @@
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:explicit>no</itunes:explicit>
 <itunes:episode>6</itunes:episode>
-</item>
-<item>
-<title>Le meilleur de la semaine du 2 novembre 2026</title>
-<link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1287492/le-meilleur-de-la-semaine-du-2-novembre-2026</link>
-<guid isPermaLink="false">ohdio-1287492</guid>
-<pubDate>Sat, 07 Nov 2026 02:30:00 +0000</pubDate>
-<description>Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : la fondation de Radio-Canada, l’adoption du SOS, l’élection de Barack Obama et la nuit des longs couteaux du Québec.</description>
-<content:encoded><![CDATA[<p>Voici un assemblage des quatre émissions diffusées cette semaine. Au menu : la fondation de Radio-Canada, l’adoption du SOS, l’élection de Barack Obama et la nuit des longs couteaux du Québec.</p><p>Épisode publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1287492/le-meilleur-de-la-semaine-du-2-novembre-2026">https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1287492/le-meilleur-de-la-semaine-du-2-novembre-2026</a></p>]]></content:encoded>
-<enclosure url="https://rcavmedias-download.akamaized.net/mp4/a421e1d7-b873-4d95-9c63-5458b264f269/2026-11-05_16_50_00_lhistoireestencorejeune_0000_128.mp4" length="86843708" type="audio/mp4"/>
-<itunes:duration>01:22:31</itunes:duration>
-<itunes:author>Radio-Canada</itunes:author>
-<itunes:explicit>no</itunes:explicit>
-<itunes:episode>5</itunes:episode>
 </item>
 </channel>
 </rss>
