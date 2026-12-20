@@ -6,7 +6,7 @@
 <language>fr-ca</language>
 <description>Patrice Roy prend le temps de discuter avec des personnalités afin de mieux comprendre des enjeux de notre société.  Toutes les deux semaines, en dehors du rythme effréné de l’actualité, il nous convie à des conversations intimes qui donnent lieu à des échanges pertinents et parfois inédits, Patrice et les gens qu’il reçoit ayant l'occasion de dévoiler un peu plus le fond de leur pensée.Également disponible sur Tou.tv.</description>
 <copyright>© ICI Radio-Canada — audio hébergé par Radio-Canada, flux généré pour usage personnel</copyright>
-<lastBuildDate>Sun, 20 Dec 2026 08:00:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 16:20:27 +0000</lastBuildDate>
 <itunes:author>Radio-Canada</itunes:author>
 <itunes:owner><itunes:name>ICI Radio-Canada</itunes:name></itunes:owner>
 <itunes:image href="https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/hors-des-ondes-balado-visuel-moteur-ohdio.jpg"/>
@@ -14,6 +14,19 @@
 <itunes:category text="Society &amp; Culture"/>
 <image><url>https://images.radio-canada.ca/q_auto,w_1200/v1/audio/balado/1x1/hors-des-ondes-balado-visuel-moteur-ohdio.jpg</url><title>Hors des ondes avec Patrice Roy</title><link>https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy</link></image>
 <atom:link href="https://raw.githubusercontent.com/fpigeon/rss-ohdio/main/hors-des-ondes.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Chercher de la vie extraterrestre, avec Farah Alibay, de la NASA</title>
+<link>https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy/1296468/chercher-de-la-vie-extraterrestre-avec-farah-alibay-de-la-nasa</link>
+<guid isPermaLink="false">ohdio-1296468</guid>
+<pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+<description>L’animateur Patrice Roy ne propose rien de moins qu’un voyage astral  avec Farah Alibay, ingénieure en aérospatiale à la NASA. Avec elle, il tente de répondre à des questions qui donnent le vertige : quelle est la vraie taille de l'Univers? Y a-t-il de la vie sur d'autres planètes? Pourrait-on déménager sur Mars, comme le propose le milliardaire américain Elon Musk?</description>
+<content:encoded><![CDATA[<p>L’animateur Patrice Roy ne propose rien de moins qu’un voyage astral  avec Farah Alibay, ingénieure en aérospatiale à la NASA. Avec elle, il tente de répondre à des questions qui donnent le vertige : quelle est la vraie taille de l'Univers? Y a-t-il de la vie sur d'autres planètes? Pourrait-on déménager sur Mars, comme le propose le milliardaire américain Elon Musk?</p><p>Épisode publié sur OHdio : <a href="https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy/1296468/chercher-de-la-vie-extraterrestre-avec-farah-alibay-de-la-nasa">https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy/1296468/chercher-de-la-vie-extraterrestre-avec-farah-alibay-de-la-nasa</a></p>]]></content:encoded>
+<enclosure url="https://rcavmedias-download.akamaized.net/mp4/8bab364f-27a4-41ed-b96c-27f597b2907f/2026-12-15_10_06_34_horsdesondespatriceroyohdio_0000_128.mp4" length="58983862" type="audio/mp4"/>
+<itunes:duration>00:53:16</itunes:duration>
+<itunes:author>Radio-Canada</itunes:author>
+<itunes:explicit>no</itunes:explicit>
+<itunes:episode>11</itunes:episode>
+</item>
 <item>
 <title>Le dangereux pouvoir des géants de la tech, avec Giuliano da Empoli</title>
 <link>https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy/1294294/le-dangereux-pouvoir-des-geants-de-la-tech-avec-giuliano-da-empoli</link>
